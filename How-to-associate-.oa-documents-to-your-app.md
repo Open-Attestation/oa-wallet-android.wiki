@@ -14,5 +14,5 @@
     android:scheme="content" />
 </intent-filter>
 ```
-On the Android system, as `.oa` files do not have an official MIME type, they are classified as `application/octet-stream`.
+On Android system, as `.oa` files do not have an official MIME type, they are classified as `application/octet-stream`.
 This means the oa-wallet-android app will be an option whenever a file of MIME type `application/octet-stream` is opened/shared from other apps. You will have to add extra logic into your app to check for the file extension before further processing.
